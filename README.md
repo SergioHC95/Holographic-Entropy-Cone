@@ -53,7 +53,7 @@ the two catalogues cover exactly the same listed representatives.
 Rows use cardinality-then-lexicographic subset order. Non-lift facet rows are
 row-lexicographically sorted. There is exactly one full-map proof per listed facet,
 bound by content rather than facet-row position. The six-party data has
-**87,870 listed facet representatives**, with exactly matching inequality
+**87,886 listed facet representatives**, with exactly matching inequality
 and proof catalogues. Candidates without facet certification do not belong
 in the accepted data tree.
 `data/storage.json` binds every payload to its byte length and SHA256. Ray and
@@ -904,8 +904,8 @@ The [Mistral ARM wave 374 ledger](research/ray-graph-minimal-15-vertex-realizati
 adds five ray/graph pairs with exact 15-vertex realizations and exhaustive
 14-vertex exclusions.
 
-Across all party counts, **87,884 full-map proofs** occupy **98 proof shards**
-totalling **196,149,521 bytes**. Git LFS is not required.
+Across all party counts, **87,900 full-map proofs** occupy **99 proof shards**
+totalling **196,250,054 bytes**. Git LFS is not required.
 
 One [mathematical specification](docs/proofs.md) defines the reconstruction
 contract. One [schema](schemas/repository.schema.json) describes proofs,
@@ -978,7 +978,7 @@ proof coverage does not mean the six-party cone is fully known.
 | 3 | 2 | 7 | 2 | 7 | 2 | complete |
 | 4 | 2 | 20 | 3 | 20 | 2 | complete |
 | 5 | 8 | 372 | 19 | 2,267 | 8 | complete |
-| 6 | 87,870 | 436,233,938 | 3,806,658 | 19,022,740,012 | 87,870 | partial |
+| 6 | 87,886 | 436,314,578 | 3,806,658 | 19,022,740,012 | 87,886 | partial |
 
 CI recomputes this table and the proof-storage totals from the data; stale
 README counts fail the tests. These documentation checks do not replace
