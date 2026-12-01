@@ -904,8 +904,8 @@ The [Mistral ARM wave 374 ledger](research/ray-graph-minimal-15-vertex-realizati
 adds five ray/graph pairs with exact 15-vertex realizations and exhaustive
 14-vertex exclusions.
 
-Across all party counts, **87,981 full-map proofs** occupy **103 proof shards**
-totalling **196,752,601 bytes**. Git LFS is not required.
+Across all party counts, **88,166 full-map proofs** occupy **104 proof shards**
+totalling **197,258,570 bytes**. Git LFS is not required.
 
 One [mathematical specification](docs/proofs.md) defines the reconstruction
 contract. One [schema](schemas/repository.schema.json) describes proofs,
