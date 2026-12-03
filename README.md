@@ -72,7 +72,7 @@ fewest total vertices among verified realizations, supported where required by
 exhaustive lower-vertex exclusions. Four rays have proven minima above 15,
 including the 20-vertex pentagon (`+034`), whose integer lower bound replays via
 `uv run python research/verify_pentagon_minimum.py`. Per-run provenance for
-minimality evidence lives in [`research/`](research/).
+minimality evidence lives in the [research ledgers](research/ray-graph-minimal-15-vertex-realizations.json).
 
 Across all party counts, **88,072 full-map proofs** occupy **104 proof shards**
 totalling **196,994,215 bytes**. Git LFS is not required.
