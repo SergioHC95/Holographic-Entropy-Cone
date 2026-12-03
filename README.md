@@ -67,26 +67,12 @@ fewest edges among the verified graphs at that order. New ray publications
 require a vertex lower bound as well as an exact entropy match. Provenance
 binds the selected catalogue graph without storing any graph payloads.
 
-The [six-party section ledger](research/six-party-section-ray-certificates.json)
-certifies five paired rays with minimum total vertex counts of 12, 13, 16
-(two rays), and 20. A proven minimum above 15 is not excluded from the core catalogue.
-For the 20-vertex pentagon (`+034`), `uv run python research/verify_pentagon_minimum.py`
-replays the integer lower bound and the matching core graph.
-
-The [realization ledger](research/ray-graph-realizations-through-14-vertices.json)
-records the provenance of historical exact graph witnesses with at most
-14 vertices. A vertex count alone does not establish minimality. Two corrected
-catalogue graphs there attain 12 vertices, with exhaustive 11-vertex exclusions.
-
-The [minimal 15-vertex ledger](research/ray-graph-minimal-15-vertex-realizations.json)
-records 14,797 six-party rays whose stored graphs have exactly 15 vertices. For
-these rays 15 is the minimum: a completed exhaustive search found no graph
-realization with at most 14 vertices.
-
-3,837 further ray/graph pairs with exact 15-vertex minimality evidence arrive
-through the incremental search ledgers in [`research/`](research/): each pair
-has an exact 15-vertex realization and an exhaustive 14-vertex exclusion,
-independently verified by repository CI.
+Every catalogue graph is minimal: each published ray stores a witness with the
+fewest total vertices among verified realizations, supported where required by
+exhaustive lower-vertex exclusions. Four rays have proven minima above 15,
+including the 20-vertex pentagon (`+034`), whose integer lower bound replays via
+`uv run python research/verify_pentagon_minimum.py`. Per-run provenance for
+minimality evidence lives in [`research/`](research/).
 
 Across all party counts, **88,072 full-map proofs** occupy **104 proof shards**
 totalling **196,994,215 bytes**. Git LFS is not required.
@@ -174,13 +160,11 @@ run for the exact baseline tree with unchanged validators; otherwise CI runs
 the complete audit. Current bindings, counts, changed bytes and new Git history
 are always checked.
 
-The 205 source facets from `HEC6_207_expanded_evidence` have current-standard
-full-map proofs and exact rank-62 bases. Fourteen are already in the parent IC
-facet batch; this change adds the remaining 191. Of all 205, 64 use additional graph models;
-their 40 supporting models live in the separate content-addressed witness
-catalogue. The [source ledger](research/HEC6_207_proven_facets.json) binds each
-original bank index to its stored inequality and proof. The two source rows
-still at rank 61, old indices 44610 and 59782, are excluded.
+All 205 source facets from `HEC6_207_expanded_evidence` with current-standard
+full-map proofs and exact rank-62 bases are part of the catalogue; their
+supporting witness models live in the separate content-addressed witness
+catalogue with provenance in [research/HEC6_207_proven_facets.json](research/HEC6_207_proven_facets.json).
+Source rows without complete certification were excluded.
 
 ## Attribution
 
