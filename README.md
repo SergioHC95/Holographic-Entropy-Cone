@@ -67,6 +67,14 @@ fewest edges among the verified graphs at that order. New ray publications
 require a vertex lower bound as well as an exact entropy match. Provenance
 binds the selected catalogue graph without storing any graph payloads.
 
+Two further ledgers complete the current minimality evidence. The
+[campaign exact ledger](research/ray-graph-minimal-15-vertex-realizations-campaign-exact.json)
+supplies proven-minimal 15-vertex realizations for 43,020 catalogue rays, each with an exhaustive
+14-vertex exclusion. For the newly imported wave, the
+[certified minimal realizations ledger](research/new-extreme-rays-certified-minimal-realizations.json)
+records 6,119 verified-extreme novel rays with certified minimal graphs for N=13 (38) and
+N=14 (430) so far, with the N=15 level in progress.
+
 Every catalogue graph is minimal: each published ray stores a witness with the
 fewest total vertices among verified realizations, supported where required by
 exhaustive lower-vertex exclusions. Four rays have proven minima above 15,
@@ -148,7 +156,7 @@ proof coverage does not mean the six-party cone is fully known.
 | 3 | 2 | 7 | 2 | 7 | 2 | complete |
 | 4 | 2 | 20 | 3 | 20 | 2 | complete |
 | 5 | 8 | 372 | 19 | 2,267 | 8 | complete |
-| 6 | 88,058 | 437,168,858 | 3,806,658 | 19,022,740,012 | 88,058 | partial |
+| 6 | 88,058 | 437,168,858 | 3,807,132 | 19,025,116,372 | 88,058 | partial |
 
 CI recomputes this table and the proof-storage totals from the data; stale
 README counts fail the tests. These documentation checks do not replace
