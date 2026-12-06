@@ -9037,9 +9037,9 @@
       "sha256": "ffce579b7ad5e29f8691274237188e9928ebde25c34da37731c36fcc5911ea30"
     },
     {
-      "bytes": 188660,
+      "bytes": 238343,
       "path": "data/n=6/graphs.json",
-      "sha256": "f5e6a4b357a881857a5d05503172ff62b1cd21af2a50476b552cb0746ae89532"
+      "sha256": "df5655030c0c923c81f2a398faf0b835794750567c2c8e8938606dfea2b6f578"
     },
     {
       "bytes": 45521003,
@@ -16972,9 +16972,9 @@
       "sha256": "ff80a98a5d835ac4b99212b5d00cd63ada6f9b0105f00fe16f8f71ae1e01c939"
     },
     {
-      "bytes": 157731,
+      "bytes": 199406,
       "path": "data/n=6/rays.json",
-      "sha256": "4eddc373a332c1c1a6382d9cf85894cdc31bba2cdfcc75d7b20ceac1f4e93533"
+      "sha256": "0e5426fc0427ec8825326164ca5b7477497dc2441feaa2564f3da78c91713eb4"
     },
     {
       "bytes": 16771487,
