@@ -1,0 +1,622 @@
+{
+  "format": "hec-minimal-15-realization-ledger-index/1",
+  "description": "Index of per-wave minimal 15-vertex realization ledgers. Each listed file records six-party ray/graph pairs with an exact 15-vertex realization and an exhaustive 14-vertex exclusion.",
+  "ledgers": [
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-adaptive.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-anchored.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-campaign-exact.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-certified-continuation.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-continuation.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-followthrough.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-followup.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-after-347.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-after-348.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-after-349.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-after-350.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-after-352.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-after-353.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-after-354.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-after-355.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-budgeted-native.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-budgeted.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-continuation.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-expanded-native.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-expanded.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-post353-arm-final.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-post353-arm-first.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-queue-continuation.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-eighteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-eighth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-eleventh.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-fifteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-fifth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-first.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-fourteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-fourth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-nineteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-ninth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-second.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-seventeenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-seventh.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-sixteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-sixth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-tenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-third.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-thirteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-twelfth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-six-hour-surge-twentieth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier-validation.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-frontier.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-latest.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-native-after-333.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-native-tail.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-post-364.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-post-372.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-projection.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-after-budget-pilot.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-amd-tail-and-arm.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-amd-wave-380.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-343.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-344.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-345.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-347.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-348.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-351.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-352.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-353.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-354.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-355.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-357.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-358.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-360.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-361.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-wave-362.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-arm-waves-363-364.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-capacity-live-and-arm.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-continuing-arm-and-amd.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-continuing-arm.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-dev-arm-proof-block.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-first-budget-wave.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-follow-on-wave.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-fourth-arm-block.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-later-arm-waves.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-live-rows-and-controls.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-live-rows-first.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-live-rows-second.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-next-arm-block.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-next-verified-waves.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-novel-roots-and-lookahead.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-resumed-arm-wave.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-second-budget-block.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-rechallenge-third-arm-block.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-recombined.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-relabeled-frontier.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-amd-first.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-arm-fifth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-arm-first.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-arm-followup.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-arm-fourth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-arm-second.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-arm-third-complete.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-arm-third.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-eighteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-eighth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-eleventh.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-fifteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-fifth-complete.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-fourteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-fourth-complete.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-mistral-recovery.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-native-followup.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-native.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-nineteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-ninth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-seventeenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-seventh.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-sixteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-sixth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-tenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-thirteenth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-thirtieth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-thirty-first.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-thirty-fourth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-thirty-second.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-thirty-third.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-twelfth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-twentieth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-twenty-eighth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-twenty-fifth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-twenty-first.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-twenty-fourth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-twenty-ninth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-twenty-second.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-twenty-seventh.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-twenty-sixth.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-frontier-twenty-third.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-amd-wave-401.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-amd-wave-402.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-amd-wave-403.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-amd-wave-405.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-amd-wave-408.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-amd404-arm533.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-compact-wave-601.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-compact-wave-606.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-compact-wave-607.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-compact-wave-608.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-compact-wave-609.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-compact-wave-611.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-compact-wave-612.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-intake-after-383.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-intake-after-518.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-intake-after-547.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-latest-intake.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-native-intake.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-recovered-waves-538-610.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-371.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-374.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-375.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-379.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-383.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-502.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-503.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-506.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-509.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-510.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-511.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-513.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-514.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-515.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-518.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-519.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-521.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-522.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-523.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-525.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-526.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-527.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-529.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-531.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-534.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-537.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-539.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-541.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-542.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-543.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-545.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-546.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-547.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-549.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-550.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-553.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-554.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-557.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-561.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-562.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-565.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-566.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-569.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-renewed-six-hour-wave-570.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-six-hour-extension-arm-and-replayed-amd.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-six-hour-extension-arm-wave-376.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-six-hour-extension-arm-wave-377.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-six-hour-extension-arm-wave-381.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-six-hour-extension-first-batch.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-six-hour-extension-next-arm.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-six-hour-extension-recovered-arm.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-six-hour-extension-wave-501.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-six-hour-extension-wave-505.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-structural.json"
+    },
+    {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-witness-tail.json"
+    }
+  ],
+  "count": 205
+}
