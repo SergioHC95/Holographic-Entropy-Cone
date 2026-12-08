@@ -1,5 +1,5 @@
 {
-  "count": 3807284,
+  "count": 3807364,
   "format": "hec-graph-catalogue",
   "shards": [
     {
@@ -8851,6 +8851,11 @@
       "sha256": "cefdfcad1e1dd351de0b8e0af19b4520fb4f650dde338f01a655e36b4fbddcdb",
       "count": 152,
       "bytes": 65928
+    },
+    {
+      "sha256": "2a033352fc4bc142af966789953d9f675cc49f14c812ec2c53b8549bd4326c0f",
+      "count": 80,
+      "bytes": 34625
     }
   ]
 }
