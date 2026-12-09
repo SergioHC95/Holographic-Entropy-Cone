@@ -53,7 +53,7 @@ the two catalogues cover exactly the same listed representatives.
 Rows use cardinality-then-lexicographic subset order. Non-lift facet rows are
 row-lexicographically sorted. There is exactly one full-map proof per listed facet,
 bound by content rather than facet-row position. The six-party data has
-**88,107 listed facet representatives**, with exactly matching inequality
+**88,109 listed facet representatives**, with exactly matching inequality
 and proof catalogues. Candidates without facet certification do not belong
 in the accepted data tree.
 `data/storage.json` binds every payload to its byte length and SHA256. Ray and
@@ -82,8 +82,8 @@ including the 20-vertex pentagon (`+034`), whose integer lower bound replays via
 `uv run python research/verify_pentagon_minimum.py`. Per-run provenance for
 minimality evidence lives in the [research ledgers](research/ray-graph-minimal-15-vertex-realizations.json).
 
-Across all party counts, **88,121 full-map proofs** occupy **114 proof shards**
-totalling **197,284,652 bytes**. Git LFS is not required.
+Across all party counts, **88,123 full-map proofs** occupy **115 proof shards**
+totalling **197,295,112 bytes**. Git LFS is not required.
 The [six-party section ledger](research/six-party-section-ray-certificates.json)
 certifies five paired rays with minimum total vertex counts of 12, 13, 16
 (two rays), and 20. A proven minimum above 15 is not excluded from the core catalogue.
@@ -173,7 +173,7 @@ proof coverage does not mean the six-party cone is fully known.
 | 3 | 2 | 7 | 2 | 7 | 2 | complete |
 | 4 | 2 | 20 | 3 | 20 | 2 | complete |
 | 5 | 8 | 372 | 19 | 2,267 | 8 | complete |
-| 6 | 88,107 | 437,413,298 | 3,807,364 | 19,026,275,572 | 88,107 | partial |
+| 6 | 88,109 | 437,423,378 | 3,807,364 | 19,026,275,572 | 88,109 | partial |
 
 CI recomputes this table and the proof-storage totals from the data; stale
 README counts fail the tests. These documentation checks do not replace
