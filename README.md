@@ -173,7 +173,7 @@ proof coverage does not mean the six-party cone is fully known.
 | 3 | 2 | 7 | 2 | 7 | 2 | complete |
 | 4 | 2 | 20 | 3 | 20 | 2 | complete |
 | 5 | 8 | 372 | 19 | 2,267 | 8 | complete |
-| 6 | 88,161 | 437,680,418 | 3,807,366 | 19,026,285,652 | 88,161 | partial |
+| 6 | 88,161 | 437,680,418 | 3,807,408 | 19,026,497,332 | 88,161 | partial |
 
 CI recomputes this table and the proof-storage totals from the data; stale
 README counts fail the tests. These documentation checks do not replace
