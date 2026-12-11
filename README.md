@@ -96,7 +96,7 @@ records the provenance of historical exact graph witnesses with at most
 catalogue graphs there attain 12 vertices, with exhaustive 11-vertex exclusions.
 
 The [minimal 15-vertex realization ledgers](research/ray-graph-minimal-15-vertex-realizations-index.json)
-are indexed in one file: 205 per-wave ledgers, each recording six-party
+are indexed in one file: 206 per-wave ledgers, each recording six-party
 ray/graph pairs with an exact 15-vertex realization and an exhaustive
 14-vertex exclusion. The cone-summary table above is the single source of
 current catalogue totals.
@@ -173,7 +173,7 @@ proof coverage does not mean the six-party cone is fully known.
 | 3 | 2 | 7 | 2 | 7 | 2 | complete |
 | 4 | 2 | 20 | 3 | 20 | 2 | complete |
 | 5 | 8 | 372 | 19 | 2,267 | 8 | complete |
-| 6 | 88,161 | 437,680,418 | 3,807,364 | 19,026,275,572 | 88,161 | partial |
+| 6 | 88,161 | 437,680,418 | 3,807,408 | 19,026,497,332 | 88,161 | partial |
 
 CI recomputes this table and the proof-storage totals from the data; stale
 README counts fail the tests. These documentation checks do not replace

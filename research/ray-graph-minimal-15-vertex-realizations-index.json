@@ -141,6 +141,9 @@
       "path": "research/ray-graph-minimal-15-vertex-realizations-latest.json"
     },
     {
+      "path": "research/ray-graph-minimal-15-vertex-realizations-local-donor.json"
+    },
+    {
       "path": "research/ray-graph-minimal-15-vertex-realizations-native-after-333.json"
     },
     {
@@ -618,5 +621,5 @@
       "path": "research/ray-graph-minimal-15-vertex-realizations-witness-tail.json"
     }
   ],
-  "count": 205
+  "count": 206
 }
