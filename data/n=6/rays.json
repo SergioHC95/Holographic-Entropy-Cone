@@ -1,5 +1,5 @@
 {
-  "count": 3807408,
+  "count": 3807765,
   "format": "hec-ray-catalogue",
   "shards": [
     {
@@ -7418,14 +7418,14 @@
       "sha256": "f18515043f2a8e4514b3af4c82858bc4718e2091046b7a951e5831580eb02851"
     },
     {
-      "sha256": "319e95bc1f76c00e9f833f6170be5a27fe8e4387abb6a73bddfe4ef91d10c441",
+      "bytes": 25946,
       "count": 152,
-      "bytes": 25946
+      "sha256": "319e95bc1f76c00e9f833f6170be5a27fe8e4387abb6a73bddfe4ef91d10c441"
     },
     {
-      "sha256": "d455a0560ee7abd9bf0e881ac37ec6cd91771747994057b2a982c4860b491e54",
+      "bytes": 13703,
       "count": 80,
-      "bytes": 13703
+      "sha256": "d455a0560ee7abd9bf0e881ac37ec6cd91771747994057b2a982c4860b491e54"
     },
     {
       "bytes": 380,
@@ -7436,6 +7436,11 @@
       "bytes": 7331,
       "count": 42,
       "sha256": "3102251a5c00a4410f9cdc307cc0ad11083bed71b1c8b6b7befa03b8889d0aa8"
+    },
+    {
+      "bytes": 66208,
+      "count": 357,
+      "sha256": "f72cc94c35719a20ba5b28c662d35e875e84037230fbc72784b0e29af0bb2653"
     }
   ]
 }
