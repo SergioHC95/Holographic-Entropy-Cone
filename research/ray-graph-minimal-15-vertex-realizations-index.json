@@ -1,5 +1,5 @@
 {
-  "count": 208,
+  "count": 207,
   "description": "Index of per-wave minimal 15-vertex realization ledgers. Each listed file records six-party ray/graph pairs with an exact 15-vertex realization and an exhaustive 14-vertex exclusion.",
   "format": "hec-minimal-15-realization-ledger-index/1",
   "ledgers": [
@@ -623,9 +623,6 @@
     },
     {
       "path": "research/ray-graph-minimal-15-vertex-realizations-retained-20261211.json"
-    },
-    {
-      "path": "research/ray-graph-minimal-15-vertex-realizations-local-certificates-20261214.json"
     }
   ]
 }
